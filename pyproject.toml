@@ -1,6 +1,6 @@
 [project]
 name = "pydantic-ai-model-selection"
-version = "0.2.0"
+version = "0.2.1"
 description = "Per-request model selection, a feature for pydantic-ai-app-factory"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -26,7 +26,7 @@ dependencies = [
     # The floor pydantic-ai-app-factory itself requires; a lower one could never be installed.
     "pydantic-ai-slim>=2.62,<3",
     # The Feature contract this package implements; 0.x, so a minor may change it.
-    "pydantic-ai-app-factory>=0.5,<0.7",
+    "pydantic-ai-app-factory>=0.5,<0.8",
 ]
 
 [project.urls]
